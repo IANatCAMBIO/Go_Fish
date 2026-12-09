@@ -1,3 +1,5 @@
+> **This repository has moved.** It is now part of [Hermit OS](https://github.com/IANatCAMBIO/hermit_os), in [`apps/go_fish`](https://github.com/IANatCAMBIO/hermit_os/tree/main/apps/go_fish). This copy is archived and no longer updated.
+
 # go_fish
 
 A fast, lightweight macOS window switcher with a thumbnail grid. Replaces
